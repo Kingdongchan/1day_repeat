@@ -277,12 +277,23 @@
 
 #25
 #입력
-name = input()
+# name = input()
 
-#처리
-member = ["김동찬", "공욱재"]
-member.append(name)
-count = len(member)
+# #처리
+# member = ["김동찬", "공욱재"]
+# member.append(name)
+# count = len(member)
+
+# #출력
+# print(count)
+
+
+#26
+#입력
+members = []
+for i in range(3):
+    name = input()
+    members.append(name)
 
 #출력
-print(count)
+print(members)
