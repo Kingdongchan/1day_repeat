@@ -210,12 +210,25 @@
 #20
 #입력
 
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+
+# #출력
+# for member in members:
+#     if member == "김동찬":
+#         print(member)
+#     elif member == "정승훈":
+#         print(member)
+
+
+#21
+#입력
+
 #처리
 members = ["김동찬", "공욱재", "정승훈"]
+new_list = []
+for member in members:
+    new_list.append(member)
 
 #출력
-for member in members:
-    if member == "김동찬":
-        print(member)
-    elif member == "정승훈":
-        print(member)
+print(new_list)
