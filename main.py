@@ -68,6 +68,17 @@ name = input()
 
 #처리
 
+#출력
+print(name)
+
+
+#8
+#입력
+name = input()
+age = input()
+
+#처리
 
 #출력
 print(name)
+print(age)
