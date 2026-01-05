@@ -260,16 +260,29 @@
 
 
 #24
+# #입력
+# name1 = input()
+# name2 = input()
+# name3 = input()
+
+# #처리
+# members = []
+# members.append(name1)
+# members.append(name2)
+# members.append(name3)
+
+# #출력
+# print(members)
+
+
+#25
 #입력
-name1 = input()
-name2 = input()
-name3 = input()
+name = input()
 
 #처리
-members = []
-members.append(name1)
-members.append(name2)
-members.append(name3)
+member = ["김동찬", "공욱재"]
+member.append(name)
+count = len(member)
 
 #출력
-print(members)
+print(count)
