@@ -1,84 +1,94 @@
-#1
+# #1
+# #입력
+
+# #처리
+# name = "김동찬"
+
+# #출력
+# print(name)
+
+# #2
+# #입력
+
+# #처리
+# age = 27
+
+# #출력
+# print(age)
+
+
+# #3
+# #입력
+
+# #처리
+# first = "김"
+# last = "동찬"
+# full = first + last
+
+# #출력
+# print(full)
+
+
+# #4
+# #입력
+
+# #처리
+# age = 26
+# next_year = age + 1
+
+# #출력
+# print(next_year)
+
+
+# #5
+# #입력
+
+# #처리
+# nickname = "김동찬"
+# nickname = "공욱재"
+
+# #출력
+# print(nickname)
+
+
+# #6
+# #입력
+
+# #처리
+# original = "김동찬"
+# copy= original
+
+# #출력
+# print(copy)
+
+
+# #7
+# #입력
+# name = input()
+
+# #처리
+
+# #출력
+# print(name)
+
+
+# #8
+# #입력
+# name = input()
+# age = input()
+
+# #처리
+
+# #출력
+# print(name)
+# print(age)
+
+
+#9
 #입력
 
 #처리
-name = "김동찬"
+members = []
 
 #출력
-print(name)
-
-#2
-#입력
-
-#처리
-age = 27
-
-#출력
-print(age)
-
-
-#3
-#입력
-
-#처리
-first = "김"
-last = "동찬"
-full = first + last
-
-#출력
-print(full)
-
-
-#4
-#입력
-
-#처리
-age = 26
-next_year = age + 1
-
-#출력
-print(next_year)
-
-
-#5
-#입력
-
-#처리
-nickname = "김동찬"
-nickname = "공욱재"
-
-#출력
-print(nickname)
-
-
-#6
-#입력
-
-#처리
-original = "김동찬"
-copy= original
-
-#출력
-print(copy)
-
-
-#7
-#입력
-name = input()
-
-#처리
-
-#출력
-print(name)
-
-
-#8
-#입력
-name = input()
-age = input()
-
-#처리
-
-#출력
-print(name)
-print(age)
+print(members)
