@@ -173,3 +173,13 @@
 # print(remove)
 # print(members)
 
+
+#17
+#입력
+
+#처리
+members = ["김동찬", "공욱재", "정승훈"]
+
+#출력
+for member in members:
+    print(member)
