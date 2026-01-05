@@ -25,6 +25,7 @@ first = "김"
 last = "동찬"
 full = first + last
 
+#출력
 print(full)
 
 
@@ -34,5 +35,17 @@ print(full)
 #처리
 age = 26
 next_year = age + 1
+
+#출력
 print(next_year)
 
+
+#5
+#입력
+
+#처리
+nickname = "김동찬"
+nickname = "공욱재"
+
+#출력
+print(nickname)
