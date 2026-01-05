@@ -49,3 +49,14 @@ nickname = "공욱재"
 
 #출력
 print(nickname)
+
+
+#6
+#입력
+
+#처리
+original = "김동찬"
+copy= original
+
+#출력
+print(copy)
