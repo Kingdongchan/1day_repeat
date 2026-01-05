@@ -323,13 +323,24 @@
 # print(target)
 
 
-#29
+# #29
+# #입력
+# idx = int(input())
+
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# target = members[idx]
+
+# #출력
+# print(target)
+
+
+#30
 #입력
-idx = int(input())
 
 #처리
 members = ["김동찬", "공욱재", "정승훈"]
-target = members[idx]
 
 #출력
-print(target)
+for idx, member in enumerate(members):
+    print(idx, member)
