@@ -88,7 +88,17 @@
 #입력
 
 #처리
-members = []
+# members = []
+
+# #출력
+# print(members)
+
+
+#10
+#입력
+
+#처리
+members = ["김동찬", "공욱재", "정승훈"]
 
 #출력
 print(members)
