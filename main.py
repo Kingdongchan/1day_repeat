@@ -248,12 +248,28 @@
 
 
 #23
+# #입력
+# name = input()
+
+# #처리
+# members = []
+# members.append(name)
+
+# #출력
+# print(members)
+
+
+#24
 #입력
-name = input()
+name1 = input()
+name2 = input()
+name3 = input()
 
 #처리
 members = []
-members.append(name)
+members.append(name1)
+members.append(name2)
+members.append(name3)
 
 #출력
 print(members)
