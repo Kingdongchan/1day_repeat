@@ -316,8 +316,20 @@
 
 #28
 #입력
+# members = ["김동찬", "공욱재", "정승훈"]
+# target = members[1]
+
+# #출력
+# print(target)
+
+
+#29
+#입력
+idx = int(input())
+
+#처리
 members = ["김동찬", "공욱재", "정승훈"]
-target = members[1]
+target = members[idx]
 
 #출력
 print(target)
