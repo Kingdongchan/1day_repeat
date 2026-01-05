@@ -120,9 +120,20 @@
 #12
 #입력
 
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# last = members[-1]
+
+# #출력
+# print(last)
+
+
+#13
+#입력
+
 #처리
 members = ["김동찬", "공욱재", "정승훈"]
-last = members[-1]
+count = len(members)
 
 #출력
-print(last)
+print(count)
