@@ -160,3 +160,16 @@
 
 # #출력
 # print(members)
+
+
+#16
+#입력
+
+#처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# remove = members.pop(1)
+
+# #출력
+# print(remove)
+# print(members)
+
