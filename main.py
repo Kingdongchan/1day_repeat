@@ -225,10 +225,35 @@
 #입력
 
 #처리
-members = ["김동찬", "공욱재", "정승훈"]
-new_list = []
-for member in members:
-    new_list.append(member)
+# members = ["김동찬", "공욱재", "정승훈"]
+# new_list = []
+# for member in members:
+#     new_list.append(member)
+
+# #출력
+# print(new_list)
+
+
+#22
+#입력
+
+# #처리
+# ages = [26, 27, 28]
+# total = 0
+# for age in ages:
+#     total = total + age
+
+# #출력
+# print(total)
+
+
+#23
+#입력
+name = input()
+
+#처리
+members = []
+members.append(name)
 
 #출력
-print(new_list)
+print(members)
