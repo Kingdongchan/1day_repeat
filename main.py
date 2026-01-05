@@ -288,12 +288,27 @@
 # print(count)
 
 
-#26
+# #26
+# #입력
+# members = []
+# for i in range(3):
+#     name = input()
+#     members.append(name)
+
+# #처리
+
+# #출력
+# print(members)
+
+
+#27
 #입력
-members = []
-for i in range(3):
-    name = input()
-    members.append(name)
+keword = input()
+
+#처리
+members = ["김동찬", "공욱재", "정승훈"]
+for member in members:
+    if member == keword:
+        print(member)
 
 #출력
-print(members)
