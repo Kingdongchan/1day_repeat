@@ -60,3 +60,14 @@ copy= original
 
 #출력
 print(copy)
+
+
+#7
+#입력
+name = input()
+
+#처리
+
+
+#출력
+print(name)
