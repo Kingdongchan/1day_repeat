@@ -177,9 +177,20 @@
 #17
 #입력
 
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+
+# #출력
+# for member in members:
+#     print(member)
+
+
+#18
+#입력
+
 #처리
-members = ["김동찬", "공욱재", "정승훈"]
+numbers = range(3)
 
 #출력
-for member in members:
-    print(member)
+for num in numbers:
+    print(num)
