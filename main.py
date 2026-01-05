@@ -199,9 +199,23 @@
 #19
 #입력
 
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+
+# #출력
+# for idx, member in enumerate(members):
+#     print(idx, member)
+
+
+#20
+#입력
+
 #처리
 members = ["김동찬", "공욱재", "정승훈"]
 
 #출력
-for idx, member in enumerate(members):
-    print(idx, member)
+for member in members:
+    if member == "김동찬":
+        print(member)
+    elif member == "정승훈":
+        print(member)
