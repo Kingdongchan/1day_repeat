@@ -15,3 +15,14 @@ age = 27
 
 #출력
 print(age)
+
+
+#3
+#입력
+
+#처리
+first = "김"
+last = "동찬"
+full = first + last
+
+print(full)
