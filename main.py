@@ -97,8 +97,21 @@
 #10
 #입력
 
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+
+# #출력
+# print(members)
+
+
+#11
+#입력
+
 #처리
 members = ["김동찬", "공욱재", "정승훈"]
+first = members[0]
+second = members[1]
+third = members[2]
 
 #출력
-print(members)
+print(first, second, third)
