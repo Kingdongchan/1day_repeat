@@ -26,3 +26,13 @@ last = "동찬"
 full = first + last
 
 print(full)
+
+
+#4
+#입력
+
+#처리
+age = 26
+next_year = age + 1
+print(next_year)
+
