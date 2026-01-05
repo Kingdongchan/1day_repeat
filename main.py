@@ -188,9 +188,20 @@
 #18
 #입력
 
+# #처리
+# numbers = range(3)
+
+# #출력
+# for num in numbers:
+#     print(num)
+
+
+#19
+#입력
+
 #처리
-numbers = range(3)
+members = ["김동찬", "공욱재", "정승훈"]
 
 #출력
-for num in numbers:
-    print(num)
+for idx, member in enumerate(members):
+    print(idx, member)
