@@ -151,3 +151,12 @@
 # print(members)
 
 
+#15
+#입력
+
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# members[1] = "고경명"
+
+# #출력
+# print(members)
