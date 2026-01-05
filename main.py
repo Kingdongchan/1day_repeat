@@ -131,9 +131,23 @@
 #13
 #입력
 
-#처리
-members = ["김동찬", "공욱재", "정승훈"]
-count = len(members)
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# count = len(members)
 
-#출력
-print(count)
+# #출력
+# print(count)
+
+
+#14
+#입력
+
+# #처리
+# members = []
+# members.append("김동찬")
+# members.append("공욱재")
+
+# #출력
+# print(members)
+
+
