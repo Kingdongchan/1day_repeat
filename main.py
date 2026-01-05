@@ -302,13 +302,22 @@
 
 
 #27
-#입력
-keword = input()
+# #입력
+# keword = input()
 
-#처리
+# #처리
+# members = ["김동찬", "공욱재", "정승훈"]
+# for member in members:
+#     if member == keword:
+#         print(member)
+
+# #출력
+
+
+#28
+#입력
 members = ["김동찬", "공욱재", "정승훈"]
-for member in members:
-    if member == keword:
-        print(member)
+target = members[1]
 
 #출력
+print(target)
